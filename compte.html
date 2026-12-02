@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Créer un compte — Luxuary cars city</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navigation conteneur">
+      <a class="logo" href="index.html">Luxuary<span> cars city</span></a>
+      <ul class="liens-navigation">
+        <li><a href="index.html#collection">La collection</a></li>
+
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="compte.html">Créer un compte</a></li>
+        <li><a class="lien-contact" href="rendez-vous.html">Rendez-vous</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="entete-page">
+      <div class="conteneur">
+        <p class="fil-ariane"><a href="index.html">Accueil</a> / Créer un compte</p>
+        <p class="surtitre">VOTRE ESPACE</p>
+        <h1>Bienvenue chez<br>Luxuary cars city.</h1>
+        <p>Complétez le formulaire pour préparer votre compte client.</p>
+      </div>
+    </section>
+    <section class="section-page conteneur deux-colonnes disposition-formulaire">
+      <div class="encadre">
+        <h2>Créer un compte.</h2>
+        <p class="texte-secondaire">Tous les champs sont obligatoires. Nom et prénom : 3 caractères minimum, sans espace au début.</p>
+        <!-- Balises form, fieldset, legend, label et input : séance 3. -->
+        <form id="formulaire-compte">
+          <fieldset>
+            <legend>Vos informations</legend>
+            <div class="champs-deux-colonnes">
+              <div class="champ"><label for="prenom-compte">Prénom</label><input id="prenom-compte" type="text" minlength="3" required></div>
+              <div class="champ"><label for="nom-compte">Nom</label><input id="nom-compte" type="text" minlength="3" required></div>
+            </div>
+            <div class="champ"><label for="email-compte">Adresse e-mail</label><input id="email-compte" type="email" placeholder="exemple@exemple.domaine" required></div>
+          </fieldset>
+          <fieldset>
+            <legend>Votre mot de passe</legend>
+            <div class="champ"><label for="mot-de-passe">Mot de passe (8 caractères minimum)</label><input id="mot-de-passe" type="password" minlength="8" required></div>
+            <div class="champ"><label for="confirmation-mot-de-passe">Confirmer le mot de passe</label><input id="confirmation-mot-de-passe" type="password" minlength="8" required><p class="aide-champ">Recopiez exactement le même mot de passe, avec les mêmes majuscules et espaces.</p></div>
+          </fieldset>
+          <button class="bouton bouton-orange" type="submit">Créer mon compte · démo</button>
+          <p class="message-formulaire" id="message-compte" aria-live="polite"></p>
+        </form>
+      </div>
+      <aside class="selection">
+        <p class="surtitre">LE PLAISIR DE CHOISIR</p>
+        <h3>Votre prochaine voiture vous attend.</h3>
+        <p>Explorez les six modèles et consultez leurs fiches détaillées.</p>
+        <a class="bouton bouton-orange" href="index.html#collection">Découvrir les voitures</a>
+        <p class="note-formulaire">Formulaire de démonstration : aucun compte n’est créé et aucune donnée n’est sauvegardée ou envoyée. Utilisez des informations de test.</p>
+      </aside>
+    </section>
+  </main>
+  <!-- Footer en trois colonnes, construit avec Flexbox. -->
+  <footer class="site-footer">
+    <div class="conteneur footer-grille">
+      <div class="footer-presentation">
+        <a class="footer-marque" href="index.html">Luxuary cars city</a>
+        <p>Le plaisir de choisir. La liberté de partir.</p>
+      </div>
+      <nav class="footer-navigation" aria-label="Navigation du pied de page">
+        <h3>Navigation</h3>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="index.html#collection">Collection</a></li>
+
+          <li><a href="contact.html">Contact et horaires</a></li>
+          <li><a href="compte.html">Créer un compte</a></li>
+          <li><a href="rendez-vous.html">Prendre rendez-vous</a></li>
+        </ul>
+      </nav>
+      <div class="footer-contact">
+        <h3>Contact</h3>
+        <p>12 rue des Étudiants, 75000 Ville</p>
+        <p><a href="tel:0100000000">01 00 00 00 00</a></p>
+        <p><a href="mailto:bonjour@luxuary-cars-city.example">bonjour@luxuary-cars-city.example</a></p>
+      </div>
+    </div>
+    <div class="footer-bas">
+      <p class="conteneur">© 2026 Luxuary cars city — projet du cours de développement web. Coordonnées fictives.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

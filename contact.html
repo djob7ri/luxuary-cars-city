@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Préparer une visite — Luxuary cars city</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navigation conteneur">
+      <a class="logo" href="index.html">Luxuary<span> cars city</span></a>
+      <ul class="liens-navigation">
+        <li><a href="index.html#collection">La collection</a></li>
+
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="compte.html">Créer un compte</a></li>
+        <li><a class="lien-contact" href="rendez-vous.html">Rendez-vous</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="entete-page">
+      <div class="conteneur">
+        <p class="fil-ariane"><a href="index.html">Accueil</a> / Nous rencontrer</p>
+        <p class="surtitre">VOTRE PROCHAIN DÉPART</p>
+        <h1>Parlons de votre<br>prochaine voiture.</h1>
+        <p>Retrouvez les informations utiles et préparez vos questions avant de découvrir un modèle.</p>
+      </div>
+    </section>
+    <section class="section-page conteneur deux-colonnes">
+      <div>
+        <h2>Préparer votre visite.</h2>
+        <p>Une visite permet de regarder les détails d’un véhicule et de vérifier qu’il correspond à vos besoins.</p>
+        <ul class="liste-conseils">
+          <li>Le modèle qui vous intéresse.</li>
+          <li>Le budget que vous souhaitez prévoir.</li>
+          <li>Vos trajets habituels et le nombre de passagers.</li>
+        </ul>
+        <button class="bouton bouton-orange" id="voir-conseils" type="button">Afficher les conseils</button>
+        <div id="conseils-visite" aria-live="polite"></div>
+      </div>
+      <div class="encadre">
+        <table>
+          <caption>Exemple d’horaires d’ouverture</caption>
+          <thead><tr><th scope="col">Jour</th><th scope="col">Horaires</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Lundi – vendredi</th><td>9 h – 18 h</td></tr>
+            <tr><th scope="row">Samedi</th><td>10 h – 17 h</td></tr>
+            <tr><th scope="row">Dimanche</th><td>Fermé</td></tr>
+          </tbody>
+        </table>
+        <p class="note-collection">Horaires fictifs pour illustrer un tableau HTML.</p>
+      </div>
+    </section>
+    <section class="section-showroom">
+      <div class="conteneur">
+        <p class="surtitre">LES QUESTIONS À PRÉVOIR</p>
+        <h2>Quelques points à vérifier.</h2>
+        <div class="grille-infos">
+          <article class="info"><h3>Quel usage ?</h3><p>Ville, autoroute ou trajets mixtes : pensez à la façon dont vous utiliserez votre voiture.</p></article>
+          <article class="info"><h3>Quel confort ?</h3><p>Vérifiez la place à bord, le coffre et les équipements dont vous avez besoin.</p></article>
+          <article class="info"><h3>Quel budget ?</h3><p>Pensez au prix du véhicule, mais aussi à son entretien et à son utilisation.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="section-page conteneur">
+      <h2>Vous hésitez encore ?</h2>
+      <p>Retrouvez les six modèles, puis cliquez sur le nom de la voiture qui vous intéresse pour ouvrir sa fiche détaillée.</p>
+      <a class="bouton bouton-orange" href="index.html#collection">Revoir la collection</a>
+      <p class="note-collection">Ce site est un projet pédagogique. Le formulaire de rendez-vous est une démonstration sans réservation réelle.</p>
+    </section>
+  </main>
+  <!-- Footer en trois colonnes, construit avec Flexbox. -->
+  <footer class="site-footer">
+    <div class="conteneur footer-grille">
+      <div class="footer-presentation">
+        <a class="footer-marque" href="index.html">Luxuary cars city</a>
+        <p>Le plaisir de choisir. La liberté de partir.</p>
+      </div>
+      <nav class="footer-navigation" aria-label="Navigation du pied de page">
+        <h3>Navigation</h3>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="index.html#collection">Collection</a></li>
+
+          <li><a href="contact.html">Contact et horaires</a></li>
+          <li><a href="compte.html">Créer un compte</a></li>
+          <li><a href="rendez-vous.html">Prendre rendez-vous</a></li>
+        </ul>
+      </nav>
+      <div class="footer-contact">
+        <h3>Contact</h3>
+        <p>12 rue des Étudiants, 75000 Ville</p>
+        <p><a href="tel:0100000000">01 00 00 00 00</a></p>
+        <p><a href="mailto:bonjour@luxuary-cars-city.example">bonjour@luxuary-cars-city.example</a></p>
+      </div>
+    </div>
+    <div class="footer-bas">
+      <p class="conteneur">© 2026 Luxuary cars city — projet du cours de développement web. Coordonnées fictives.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

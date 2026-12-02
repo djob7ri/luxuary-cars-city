@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prendre rendez-vous — Luxuary cars city</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navigation conteneur">
+      <a class="logo" href="index.html">Luxuary<span> cars city</span></a>
+      <ul class="liens-navigation">
+        <li><a href="index.html#collection">La collection</a></li>
+
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="compte.html">Créer un compte</a></li>
+        <li><a class="lien-contact" href="rendez-vous.html">Rendez-vous</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="entete-page">
+      <div class="conteneur">
+        <p class="fil-ariane"><a href="index.html">Accueil</a> / Prendre rendez-vous</p>
+        <p class="surtitre">PRÉPARER VOTRE ACHAT</p>
+        <h1>Rencontrons-nous<br>autour de votre projet.</h1>
+        <p>Choisissez votre voiture et le créneau souhaité pour préparer une visite.</p>
+      </div>
+    </section>
+    <section class="section-page conteneur deux-colonnes disposition-formulaire">
+      <div class="encadre">
+        <h2>Votre rendez-vous.</h2>
+        <p class="texte-secondaire">Tous les champs sont obligatoires.</p>
+        <form id="formulaire-rendez-vous">
+          <fieldset>
+            <legend>Vos coordonnées</legend>
+            <div class="champ"><label for="nom-rendez-vous">Nom et prénom</label><input id="nom-rendez-vous" type="text" minlength="3" required><p class="aide-champ">Au moins 3 caractères, sans espace au début.</p></div>
+            <div class="champs-deux-colonnes">
+              <div class="champ"><label for="email-rendez-vous">Adresse e-mail</label><input id="email-rendez-vous" type="email" placeholder="exemple@exemple.domaine" required></div>
+              <div class="champ"><label for="telephone-rendez-vous">Téléphone</label><input id="telephone-rendez-vous" type="tel" minlength="8" maxlength="8" placeholder="12345678" required><p class="aide-champ">Exactement 8 chiffres, sans espace ni indicatif.</p></div>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Votre visite</legend>
+            <div class="champ"><label for="choix-voiture">Voiture souhaitée</label><select id="choix-voiture" required><option value="">Choisissez un modèle</option></select></div>
+            <div class="champs-deux-colonnes">
+              <div class="champ"><label for="date-rendez-vous">Date souhaitée (JJ/MM/AAAA)</label><input id="date-rendez-vous" type="text" minlength="10" maxlength="10" placeholder="31/12/2026" required><p class="aide-champ">Date existante au format JJ/MM/AAAA. Le 31, décembre et les années 2026 ou antérieures sont acceptés.</p></div>
+              <div class="champ"><label for="heure-rendez-vous">Heure souhaitée</label><select id="heure-rendez-vous" required><option value="">Choisissez une heure</option><option value="10:00">10 h</option><option value="11:00">11 h</option><option value="14:00">14 h</option><option value="15:00">15 h</option><option value="16:00">16 h</option></select></div>
+            </div>
+          </fieldset>
+          <button class="bouton bouton-orange" type="submit">Préparer mon rendez-vous · démo</button>
+          <p class="message-formulaire" id="message-rendez-vous" aria-live="polite"></p>
+        </form>
+      </div>
+      <aside class="selection">
+        <p class="surtitre">UN MOMENT POUR VOTRE PROJET</p>
+        <h3>Préparez votre visite.</h3>
+        <ul class="liste-conseils"><li>Consultez les caractéristiques du modèle.</li><li>Préparez vos questions et votre budget.</li><li>Choisissez un jour d’ouverture.</li></ul>
+        <a class="bouton bouton-orange" href="contact.html">Voir les horaires</a>
+        <p class="note-formulaire">Démonstration : aucun créneau n’est bloqué, aucune demande n’est envoyée et aucun achat n’est effectué.</p>
+      </aside>
+    </section>
+  </main>
+  <!-- Footer en trois colonnes, construit avec Flexbox. -->
+  <footer class="site-footer">
+    <div class="conteneur footer-grille">
+      <div class="footer-presentation">
+        <a class="footer-marque" href="index.html">Luxuary cars city</a>
+        <p>Le plaisir de choisir. La liberté de partir.</p>
+      </div>
+      <nav class="footer-navigation" aria-label="Navigation du pied de page">
+        <h3>Navigation</h3>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="index.html#collection">Collection</a></li>
+
+          <li><a href="contact.html">Contact et horaires</a></li>
+          <li><a href="compte.html">Créer un compte</a></li>
+          <li><a href="rendez-vous.html">Prendre rendez-vous</a></li>
+        </ul>
+      </nav>
+      <div class="footer-contact">
+        <h3>Contact</h3>
+        <p>12 rue des Étudiants, 75000 Ville</p>
+        <p><a href="tel:0100000000">01 00 00 00 00</a></p>
+        <p><a href="mailto:bonjour@luxuary-cars-city.example">bonjour@luxuary-cars-city.example</a></p>
+      </div>
+    </div>
+    <div class="footer-bas">
+      <p class="conteneur">© 2026 Luxuary cars city — projet du cours de développement web. Coordonnées fictives.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+/* Modèle de boîte, couleurs, typographie et espacements. */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; color: #17242c; background: #fff; font-size: 1rem; line-height: 1.6; }
+h1, h2, h3, p { margin-top: 0; }
+h1, h2, h3 { line-height: 1.12; }
+h1 { font-size: clamp(2.5rem, 4.5vw, 4.5rem); letter-spacing: -0.1rem; margin-bottom: 1.5rem; }
+h2 { font-size: clamp(2rem, 3vw, 3rem); letter-spacing: -0.06rem; margin-bottom: 1.25rem; }
+h3 { font-size: 1.5rem; }
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; font-size: 0.9rem; cursor: pointer; }
+img { max-width: 100%; height: auto; display: block; }
+.conteneur { width: 90%; max-width: 1200px; margin: 0 auto; }
+.surtitre { font-size: 0.8rem; font-weight: bold; letter-spacing: 0.14rem; color: #b34b2c; margin-bottom: 1rem; }
+.bouton { display: inline-block; padding: 0.9rem 1.35rem; font-weight: bold; border: 0; border-radius: 0.25rem; }
+.bouton-orange { background: #b94323; color: #fff; }
+.bouton-orange:hover { background: #96331a; }
+
+/* Flexbox : navigation et alignements. Sticky : en-tête visible. */
+.site-header { position: sticky; top: 0; z-index: 10; background: #fff; border-bottom: 1px solid #e4e8eb; }
+.navigation { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.6rem; padding: 1.1rem 0; }
+.logo { font-size: 1.2rem; font-weight: bold; letter-spacing: 0.08rem; }
+.logo span { color: #b34b2c; }
+.liens-navigation { display: flex; flex-wrap: wrap; align-items: center; gap: 1.3rem; list-style: none; margin: 0; padding: 0; font-size: 0.9rem; }
+.liens-navigation a { display: inline-block; padding: 0.55rem 0; }
+.liens-navigation .lien-contact { padding: 0.55rem 1rem; border: 1px solid #17242c; border-radius: 0.25rem; }
+
+/* Base mobile : une seule colonne. */
+.hero { display: grid; grid-template-columns: 1fr; background: #edf2f4; }
+.hero-texte { padding: 3rem 7%; }
+.introduction { max-width: 470px; color: #53616a; margin-bottom: 1.8rem; }
+.note-hero { font-size: 0.85rem; color: #53616a; margin: 1.2rem 0 0; }
+.hero-visuel { position: relative; }
+.hero-visuel img { width: 100%; height: 380px; object-fit: cover; }
+.legende-hero { position: absolute; bottom: 1.5rem; left: 1.5rem; right: 1.5rem; padding: 1rem 1.25rem; background: #17242c; color: white; }
+.legende-hero span { display: block; font-size: 0.75rem; letter-spacing: 0.12rem; color: #e8a68d; }
+.legende-hero strong { display: block; font-size: 1.25rem; }
+.bandeau { background: #17242c; color: #fff; }
+.bandeau-contenu { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1.25rem; padding: 1.5rem 0; }
+.bandeau p { margin: 0; }
+.bandeau strong, .bandeau span { display: block; }
+.bandeau strong { font-size: 1.15rem; }
+.bandeau span { color: #bfcbd2; font-size: 0.85rem; }
+
+.collection { padding-top: 4rem; padding-bottom: 4rem; }
+.titre-section { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 1rem; margin-bottom: 1.75rem; }
+.titre-section h2 { max-width: 600px; margin-bottom: 0; }
+.titre-section > p { color: #53616a; margin-bottom: 0; }
+.outils { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding: 1.25rem 0; border-top: 1px solid #dce3e7; border-bottom: 1px solid #dce3e7; }
+.tri { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.outils button { background: #fff; color: #17242c; border: 1px solid #c7d1d7; border-radius: 0.25rem; padding: 0.7rem 1rem; }
+.outils button:hover { border-color: #b94323; color: #b94323; }
+.resultats { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem; padding: 1rem 0; color: #53616a; font-size: 0.9rem; }
+.resultats p { margin: 0; }
+
+/* Grid : les cartes s'adaptent à la largeur disponible. */
+.grille-voitures { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
+.voiture { border: 1px solid #dce3e7; border-radius: 0.35rem; background: #fff; }
+.photo-voiture { position: relative; }
+.photo-voiture img { width: 100%; height: 220px; object-fit: cover; border-radius: 0.35rem 0.35rem 0 0; }
+.badge { position: absolute; top: 1rem; left: 1rem; background: #fff; color: #17242c; font-size: 0.8rem; font-weight: bold; padding: 0.25rem 0.7rem; border-radius: 0.2rem; }
+.contenu-voiture { padding: 1.4rem; }
+.contenu-voiture h3 { margin-bottom: 0.35rem; }
+.description-voiture { color: #53616a; font-size: 0.9rem; }
+.caracteristiques { display: flex; flex-wrap: wrap; gap: 0.45rem 1rem; padding: 0; list-style: none; color: #53616a; font-size: 0.85rem; }
+.bas-carte { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; border-top: 1px solid #e4e8eb; padding-top: 1rem; margin-top: 1.2rem; }
+.prix { font-size: 1.5rem; font-weight: bold; }
+.bas-carte a { color: #a23b20; font-size: 0.85rem; font-weight: bold; padding: 0.6rem 0; text-decoration: underline; }
+.note-collection { color: #53616a; font-size: 0.85rem; margin: 1.5rem 0 0; }
+
+.section-showroom { background: #edf2f4; padding: 4rem 0; }
+.showroom-contenu { display: grid; grid-template-columns: 1fr; gap: 2.5rem; align-items: center; }
+.showroom-contenu > div > p { max-width: 550px; color: #53616a; }
+.liste-conseils { padding-left: 1.3rem; }
+.liste-conseils li { margin-bottom: 0.6rem; }
+.selection { background: #17242c; color: #fff; padding: 2rem; border-radius: 0.35rem; }
+.selection .surtitre { color: #efae93; }
+.selection > p { color: #c8d3d9; }
+.contact { display: grid; grid-template-columns: 1fr; gap: 2rem; padding-top: 4rem; padding-bottom: 4rem; align-items: center; }
+.contact > div > p { max-width: 490px; }
+.mention-demo { font-size: 0.85rem; color: #53616a; }
+table { border-collapse: collapse; width: 100%; }
+caption { text-align: left; font-size: 1.1rem; font-weight: bold; margin-bottom: 1rem; }
+th, td { text-align: left; padding: 0.9rem 0.5rem; border-bottom: 1px solid #dce3e7; }
+tbody th { font-weight: normal; }
+
+/* Media queries mobile-first : on ajoute des colonnes sur grand écran. */
+@media (min-width: 768px) {
+  .hero { grid-template-columns: 1fr 1fr; }
+  .hero-texte { padding: 4rem 10%; }
+  .hero-visuel img { height: 100%; min-height: 560px; }
+  .grille-voitures { grid-template-columns: repeat(2, 1fr); }
+  .showroom-contenu { grid-template-columns: 1.2fr 1fr; }
+  .contact { grid-template-columns: 1fr 1fr; gap: 4rem; }
+}
+@media (min-width: 1024px) {
+  .grille-voitures { grid-template-columns: repeat(3, 1fr); }
+  .collection, .contact { padding-top: 5rem; padding-bottom: 5rem; }
+}
+@media (max-width: 767px) {
+  .navigation { justify-content: center; }
+  .liens-navigation { justify-content: center; gap: 0.8rem; font-size: 0.85rem; }
+  .liens-navigation .lien-contact { border: 0; padding: 0.55rem 0; }
+  .bandeau-contenu { justify-content: flex-start; gap: 1.5rem 2rem; }
+}
+/* Pages supplémentaires : mêmes couleurs, Flexbox, Grid et media queries. */
+.outils > p { margin: 0; padding: 0.5rem 0; }
+.entete-page { background: #edf2f4; padding: 3.5rem 0; }
+.entete-page h1 { max-width: 850px; }
+.entete-page p { max-width: 650px; }
+.entete-page .fil-ariane { font-size: 0.9rem; margin-bottom: 2rem; }
+.fil-ariane a { text-decoration: underline; }
+.section-page { padding-top: 3.5rem; padding-bottom: 3.5rem; }
+.deux-colonnes { display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: center; }
+.photo-detail { width: 100%; height: 380px; object-fit: cover; border-radius: 0.35rem; }
+.encadre { padding: 2rem; background: #edf2f4; border-radius: 0.35rem; }
+.grille-infos { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
+.info { padding: 1.75rem; border: 1px solid #dce3e7; border-radius: 0.35rem; }
+.info h3 { font-size: 1.3rem; }
+.info p { color: #53616a; }
+.texte-secondaire { color: #53616a; }
+.etapes { padding-left: 1.4rem; }
+.etapes li { margin-bottom: 1rem; }
+#conseils-visite { margin-top: 1.25rem; }
+@media (min-width: 768px) {
+  .deux-colonnes { grid-template-columns: 1fr 1fr; gap: 3rem; }
+  .grille-infos { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* Footer inspiré de la maquette : trois colonnes, puis copyright. */
+.site-footer { background: #3c2415; color: #fff8ee; }
+.footer-grille { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; max-width: 1100px; gap: 2rem; padding-top: 3rem; padding-bottom: 3rem; text-align: center; }
+.footer-presentation, .footer-navigation, .footer-contact { flex: 1 1 220px; }
+.footer-marque { display: inline-block; font-family: Georgia, serif; font-weight: bold; font-size: 1.85rem; line-height: 1.2; margin-bottom: 1.5rem; }
+.footer-grille h3 { color: #ffb347; font-size: 1rem; margin-bottom: 1.25rem; }
+.footer-grille p { margin-bottom: 1rem; }
+.footer-navigation ul { list-style: none; padding: 0; margin: 0; }
+.footer-navigation a { display: inline-block; text-decoration: underline; padding: 0.2rem 0; }
+.site-footer a:hover { color: #ffb347; }
+.liens-navigation a:hover { color: #b34b2c; }
+.footer-bas { border-top: 1px solid #795c48; padding: 1.25rem 0; text-align: center; }
+.footer-bas p { font-size: 0.9rem; margin-top: 0; margin-bottom: 0; }
+
+/* Sources des photos et des prix des véhicules réels. */
+.credit-photo { font-size: 0.8rem; color: #53616a; margin: 0.75rem 0; }
+.credit-photo a, .note-collection a { text-decoration: underline; }
+
+/* Fiches véhicules : liens HTML, grande image et tableau des caractéristiques. */
+.nom-voiture { text-decoration: underline; }
+.nom-voiture:hover { color: #b34b2c; }
+.photo-fiche { width: 100%; height: auto; border-radius: 0.35rem; }
+.titre-photo { font-size: 1.5rem; }
+.fiche-informations { align-items: flex-start; }
+.navigation-fiches { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem; margin-top: 2rem; }
+.lien-fiche-suivante { text-decoration: underline; }
+
+/* Formulaires : modèle de boîte, Grid, unités rem et media query. */
+.disposition-formulaire { align-items: flex-start; }
+form fieldset { border: 1px solid #c7d1d7; padding: 1.25rem; margin: 0 0 1.5rem; min-width: 0; }
+form legend { font-weight: bold; padding: 0 0.5rem; }
+.champ { margin-bottom: 1.1rem; }
+.champ label { display: block; font-weight: bold; margin-bottom: 0.4rem; }
+.champ input, .champ select, .champ textarea { width: 100%; padding: 0.8rem; border: 1px solid #899aa5; border-radius: 0.25rem; background: #fff; color: #17242c; font-family: Arial, sans-serif; font-size: 1rem; }
+.champs-deux-colonnes { display: grid; grid-template-columns: 1fr; gap: 0 1rem; }
+.message-formulaire { margin: 1.25rem 0 0; font-weight: bold; }
+.note-formulaire { margin-top: 1.5rem; font-size: 0.9rem; }
+.aide-champ { margin: 0.4rem 0 0; font-size: 0.85rem; color: #53616a; }
+@media (min-width: 1024px) {
+  .disposition-formulaire { grid-template-columns: 1.5fr 1fr; }
+  .champs-deux-colonnes { grid-template-columns: repeat(2, 1fr); }
+}

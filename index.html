@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxuary cars city — Le plaisir de choisir</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HTML : structure, liens, listes et balises sémantiques. -->
+  <header class="site-header">
+    <nav class="navigation conteneur">
+      <a class="logo" href="#accueil">Luxuary<span> cars city</span></a>
+      <ul class="liens-navigation">
+        <li><a href="#collection">La collection</a></li>
+
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="compte.html">Créer un compte</a></li>
+        <li><a class="lien-contact" href="rendez-vous.html">Rendez-vous</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-texte">
+        <p class="surtitre">UNE NOUVELLE DIRECTION</p>
+        <h1>Votre prochaine<br>histoire commence<br>au volant.</h1>
+        <p class="introduction">SUV de prestige, routières sportives ou cabriolets pour profiter de la route. Découvrez votre prochain départ.</p>
+        <a class="bouton bouton-orange" href="#collection">Explorer la collection</a>
+        <p class="note-hero">Une sélection à découvrir. À votre rythme.</p>
+      </div>
+      <div class="hero-visuel">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Audi_RS6_Avant_C8_1X7A0305.jpg/960px-Audi_RS6_Avant_C8_1X7A0305.jpg" alt="Audi RS6 Avant grise photographiée de trois quarts" width="1400" height="1000">
+        <div class="legende-hero">
+          <span>LA ROUTE VOUS ATTEND</span>
+          <strong>Audi RS6 Avant Performance</strong>
+        </div>
+      </div>
+    </section>
+    <div class="conteneur"><p class="credit-photo">Photo : <a href="https://commons.wikimedia.org/wiki/File:Audi_RS6_Avant_C8_1X7A0305.jpg">Alexander Migl</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · recadrée à l’affichage.</p></div>
+
+    <div class="bandeau">
+      <div class="conteneur bandeau-contenu">
+        <p><strong>6 modèles réels</strong><span>SUV, routières et cabriolets</span></p>
+        <p><strong>6 modèles</strong><span>Une collection à explorer</span></p>
+        <p><strong>Votre rythme</strong><span>Comparez en toute simplicité</span></p>
+      </div>
+    </div>
+
+    <section class="collection conteneur" id="collection">
+      <div class="titre-section">
+        <div>
+          <p class="surtitre">LA COLLECTION</p>
+          <h2>Trouvez celle qui vous ressemble.</h2>
+        </div>
+        <p>Des lignes, du caractère.<br>Et une place pour vos projets.</p>
+      </div>
+
+      <div class="outils">
+        <p>Tous nos modèles, simplement.</p>
+        <div class="tri">
+          <button id="tri-prix" type="button">Prix croissant</button>
+          <button id="tri-prix-decroissant" type="button">Prix décroissant</button>
+          <button id="reinitialiser" type="button">Ordre initial</button>
+        </div>
+      </div>
+
+      <div class="resultats" aria-live="polite">
+        <p id="nombre-resultats"></p>
+        <p id="prix-moyen"></p>
+      </div>
+      <!-- JavaScript remplit cette grille à partir du tableau d'objets. -->
+      <div class="grille-voitures" id="liste-voitures"></div>
+      <noscript><p>Activez JavaScript pour afficher les voitures.</p></noscript>
+      <p class="note-collection">Modèles réels, versions et années précisées. Prix d’occasion indicatifs en euros, consultés le 1er décembre 2026 : ils varient selon le kilométrage, l’état et les frais. Photos représentatives : année, finition et équipements peuvent différer. L’Audi RS6 Avant est un break sportif.</p>
+    </section>
+
+    <section class="section-showroom" id="showroom">
+      <div class="conteneur showroom-contenu">
+        <div>
+          <p class="surtitre">LE SENS DU DÉTAIL</p>
+          <h2>Un choix qui mérite<br>qu’on prenne le temps.</h2>
+          <p>Commencez par votre usage : les trajets en ville, les départs en famille ou le plaisir des longues distances. Comparez ensuite les modèles de la collection.</p>
+          <ul class="liste-conseils">
+            <li>Choisissez une catégorie adaptée à vos trajets.</li>
+            <li>Comparez les prix des modèles présentés.</li>
+            <li>Repérez le modèle que vous souhaitez découvrir.</li>
+          </ul>
+
+        </div>
+        <aside class="selection">
+          <p class="surtitre">CHAQUE MODÈLE A SA FICHE</p>
+          <h3>Découvrez chaque voiture en détail.</h3>
+          <p>Cliquez sur le nom d’une voiture dans la collection pour voir sa grande photo, ses caractéristiques et son prix.</p>
+          <a class="bouton bouton-orange" href="index.html#collection">Voir les voitures</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="contact conteneur" id="contact">
+      <div>
+        <p class="surtitre">ON EN PARLE ?</p>
+        <h2>Votre prochain départ<br>se prépare ici.</h2>
+        <p>Vous avez repéré un modèle ? Retrouvez son nom dans la collection et préparez vos questions pour votre visite.</p>
+        <a class="bouton bouton-orange" href="rendez-vous.html">Prendre rendez-vous</a>
+        <p class="mention-demo">Projet de classe : ce showroom est fictif et ne propose pas de réservation réelle.</p>
+      </div>
+      <div class="horaires">
+        <table>
+          <caption>Exemple d’horaires du showroom</caption>
+          <thead><tr><th scope="col">Jour</th><th scope="col">Horaires</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Lundi – vendredi</th><td>9 h – 18 h</td></tr>
+            <tr><th scope="row">Samedi</th><td>10 h – 17 h</td></tr>
+            <tr><th scope="row">Dimanche</th><td>Fermé</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer en trois colonnes, construit avec Flexbox. -->
+  <footer class="site-footer">
+    <div class="conteneur footer-grille">
+      <div class="footer-presentation">
+        <a class="footer-marque" href="index.html">Luxuary cars city</a>
+        <p>Le plaisir de choisir. La liberté de partir.</p>
+      </div>
+      <nav class="footer-navigation" aria-label="Navigation du pied de page">
+        <h3>Navigation</h3>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="index.html#collection">Collection</a></li>
+
+          <li><a href="contact.html">Contact et horaires</a></li>
+          <li><a href="compte.html">Créer un compte</a></li>
+          <li><a href="rendez-vous.html">Prendre rendez-vous</a></li>
+        </ul>
+      </nav>
+      <div class="footer-contact">
+        <h3>Contact</h3>
+        <p>12 rue des Étudiants, 75000 Ville</p>
+        <p><a href="tel:0100000000">01 00 00 00 00</a></p>
+        <p><a href="mailto:bonjour@luxuary-cars-city.example">bonjour@luxuary-cars-city.example</a></p>
+      </div>
+    </div>
+    <div class="footer-bas">
+      <p class="conteneur">© 2026 Luxuary cars city — projet du cours de développement web. Coordonnées fictives.</p>
+    </div>
+  </footer>
+  <!-- Le script est placé après le HTML qu'il utilise. -->
+  <script src="script.js"></script>
+</body>
+</html>
